@@ -1,0 +1,6 @@
+gradio_client>=2.7
+huggingface_hub>=1.0
+pillow>=11
+numpy>=2
+imageio>=2.37
+imageio-ffmpeg>=0.6

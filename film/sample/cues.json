@@ -1,0 +1,33 @@
+{"width": 1280, "height": 720, "fps": 24,
+ "shots": [
+  {"clip": "out/c1.mp4", "start": 0.0, "length": 3.25, "at": 0.0},
+  {"clip": "out/c2.mp4", "start": 0.0, "length": 2.5, "at": 3.25},
+  {"still": "out/s3_brick_b.png", "length": 3.5, "push": 5, "at": 5.75},
+  {"clip": "out/c4.mp4", "start": 0.0, "length": 3.25, "at": 9.25},
+  {"clip": "out/c5.mp4", "start": 0.0, "length": 3.25, "at": 12.5},
+  {"still": "out/s6_end_b.png", "length": 3.5, "push": 4, "at": 15.75}
+ ],
+ "elements": [
+  {"type": "caption", "text": "A paper makes a claim: this bridge holds.", "start": 0.3, "end": 3.1},
+  {"type": "caption", "text": "But does it hold?", "start": 3.7, "end": 5.6},
+  {"type": "caption", "text": "So we build it again, and test it ourselves.", "start": 6.0, "end": 9.1},
+  {"type": "caption", "text": "Every result is written down. Even the wobbly ones.", "start": 9.4, "end": 12.45},
+  {"type": "caption", "text": "Then, one honest verdict.", "start": 12.7, "end": 15.6},
+  {"type": "label", "text": "VERIFIED", "position": "top-left", "start": 13.6, "end": 19.0},
+  {"type": "label", "text": "FALSIFIED", "position": "top", "start": 13.9, "end": 19.0},
+  {"type": "label", "text": "INCONCLUSIVE", "position": "top-right", "start": 14.2, "end": 19.0},
+  {"type": "caption", "text": "Reproduce it. Show the evidence.", "start": 16.1, "end": 19.0}
+ ],
+ "voice": [
+  {"file": "out/n1.wav", "at": 0.6},
+  {"file": "out/n2.wav", "at": 3.9},
+  {"file": "out/n3.wav", "at": 6.1},
+  {"file": "out/n4.wav", "at": 9.6},
+  {"file": "out/n5.wav", "at": 12.7}
+ ],
+ "sfx": [
+  {"file": "out/tick.wav", "at": 3.5, "gain": -8},
+  {"file": "out/squeak.wav", "at": 10.9, "gain": -12},
+  {"file": "out/ding.wav", "at": 13.45, "gain": -6}
+ ],
+ "music": {"file": "out/bed.wav", "gain": -15, "duck": -7, "loop": false}}

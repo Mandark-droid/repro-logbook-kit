@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+# your private names and local exemptions: never commit or ship these
+scripts/leakscan_denylist.txt
+scripts/leakscan_allow.txt
+*.stackdump

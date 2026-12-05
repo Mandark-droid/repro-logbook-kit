@@ -1,0 +1,9 @@
+[project]
+name = "repro-logbook-kit"
+version = "0.1.0"
+description = "Tool environment for the kit and for each workspace's logbook tool: trackio (pinned, because tools/tl.py and check_pages.py match its renderer), huggingface_hub, pyarrow (parquet leak scanning), matplotlib (static README images), uv (builds each workspace's environments)"
+requires-python = "==3.12.*"
+dependencies = ["trackio==0.45.1", "huggingface_hub", "pyarrow", "matplotlib", "uv"]
+
+[tool.uv]
+package = false
